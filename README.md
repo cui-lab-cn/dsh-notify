@@ -1,5 +1,9 @@
 # dsh-notify — reply and approval notifications for DeepSeek Harness
 
+[![npm version](https://img.shields.io/npm/v/@cui-lab/dsh-notify.svg)](https://www.npmjs.com/package/@cui-lab/dsh-notify)
+[![CI](https://github.com/cui-lab-cn/dsh-notify/actions/workflows/ci.yml/badge.svg)](https://github.com/cui-lab-cn/dsh-notify/actions/workflows/ci.yml)
+[![license](https://img.shields.io/npm/l/@cui-lab/dsh-notify.svg)](LICENSE)
+
 English | [中文](#中文)
 
 A bundle for the DeepSeek Harness Desktop app: when a conversation finishes a

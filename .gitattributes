@@ -1,0 +1,10 @@
+# Normalize line endings in the repository; keep shipped files LF.
+* text=auto
+
+*.js text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.svg text eol=lf

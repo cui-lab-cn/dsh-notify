@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Notificaciones",
+    "description": "Notificaciones de escritorio, un tono de dos notas y una tarjeta de no leídas que puedes arrastrar cuando una conversación termina una respuesta o espera tu aprobación, tu respuesta o la revisión de un plan. Las filas en Ajustes → General eligen cuándo avisa una respuesta terminada, si avisan las aprobaciones y las preguntas pendientes, el sonido, si los títulos quedan privados y si aparece la tarjeta; arrástrala donde te venga bien y se recordará. Al hacer clic en una notificación se abre esa conversación; traer al frente una ventana que está detrás de otra aplicación sigue siendo una limitación conocida de este shell de escritorio."
+  }
+}

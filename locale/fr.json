@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Notifications",
+    "description": "Notifications de bureau, un son de deux notes et une carte des non-lus déplaçable lorsqu’une conversation termine une réponse ou attend votre approbation, votre réponse ou l’examen d’un plan. Les lignes de Réglages → Général choisissent le moment des notifications de fin de réponse, l’activation des approbations et des questions en attente, le son, si les titres restent privés et si la carte apparaît ; faites-la glisser où vous voulez, la position est retenue. Cliquer sur une notification ouvre cette conversation ; amener au premier plan une fenêtre masquée par une autre application reste une limitation connue de ce shell de bureau."
+  }
+}

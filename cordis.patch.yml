@@ -1,0 +1,5 @@
+# The row id below is both the Loader entry id and the Host settings namespace
+# the browser half reads with ctx.configForms.get('dsh-notify').
+- insert:
+    - id: dsh-notify
+      name: '@cui-lab/dsh-notify'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Notifications",
+    "description": "Desktop notifications, a two-tone chime, and a draggable unread card whenever a conversation finishes a reply or waits for your approval, your answer, or a plan review. Rows in Settings → General choose when completions notify, whether approvals and pending questions do, the sound, whether titles stay private, and whether the card appears; drag the card somewhere convenient and the spot is remembered. Clicking a notification opens that conversation; raising a window that sits behind another app stays a known limitation of the Desktop shell."
+  }
+}

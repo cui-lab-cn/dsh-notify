@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Notificações",
+    "description": "Notificações da área de trabalho, um som de duas notas e um cartão de não lidas que pode ser arrastado quando uma conversa conclui uma resposta ou aguarda sua aprovação, sua resposta ou a revisão de um plano. As linhas em Configurações → Geral definem quando uma resposta concluída notifica, se aprovações e perguntas pendentes notificam, o som, se os títulos ficam privados e se o cartão aparece; arraste-o para onde for melhor e a posição é lembrada. Clicar em uma notificação abre essa conversa; trazer para a frente uma janela coberta por outro aplicativo continua sendo uma limitação conhecida deste shell de desktop."
+  }
+}

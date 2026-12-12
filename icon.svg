@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Notifications">
+  <!-- Handle -->
+  <rect x="16.9" y="6.2" width="2.2" height="3.4" rx="1.1" fill="#4D6BFE"/>
+  <!-- Dome and body -->
+  <path d="M11.6 21.4 V15.8 A6.4 6.4 0 0 1 24.4 15.8 V21.4 Z" fill="#4D6BFE"/>
+  <!-- Rim -->
+  <rect x="8.8" y="21" width="18.4" height="2.8" rx="1.4" fill="#4D6BFE"/>
+  <!-- Clapper -->
+  <circle cx="18" cy="26" r="2.2" fill="#4D6BFE"/>
+  <!-- Unread dot -->
+  <circle cx="28.6" cy="9" r="2.9" fill="#E39A2B"/>
+</svg>

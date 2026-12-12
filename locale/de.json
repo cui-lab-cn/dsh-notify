@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Benachrichtigungen",
+    "description": "Desktop-Benachrichtigungen, ein Zweiklang und eine verschiebbare Karte ungelesener Antworten, wenn eine Unterhaltung eine Antwort abschließt oder auf Ihre Genehmigung, Ihre Antwort oder eine Planprüfung wartet. Die Zeilen unter Einstellungen → Allgemein legen fest, wann abgeschlossene Antworten melden, ob Genehmigungen und offene Fragen melden, welcher Ton spielt, ob Titel privat bleiben und ob die Karte erscheint; an eine passende Stelle ziehen, sie wird gemerkt. Ein Klick auf eine Benachrichtigung öffnet diese Unterhaltung; ein von einer anderen Anwendung verdecktes Fenster in den Vordergrund zu holen bleibt eine bekannte Einschränkung dieser Desktop-Shell."
+  }
+}

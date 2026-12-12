@@ -4,6 +4,14 @@ All notable changes to this bundle are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses
 [semantic versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.1] - 2026-12-12
+
+### Changed
+
+- Package metadata: `repository`, `homepage`, and `bugs` point at the GitHub
+  repository, so the npm page links to the source.
+- The README gained npm, CI, and license badges.
+
 ## [0.1.0] - 2026-12-11
 
 First release.
